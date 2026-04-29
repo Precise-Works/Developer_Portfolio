@@ -9,7 +9,7 @@ A modern and responsive developer portfolio built to showcase projects, skills, 
 This portfolio highlights:
 - My best projects
 - My technical skills
-- Ways to contact and collaborate with me
+- Ways to contact and collaborate
 
 It is designed with simplicity, performance, and user experience in mind.
 
